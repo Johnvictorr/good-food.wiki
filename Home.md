@@ -42,7 +42,7 @@ Este projeto é uma aplicação web moderna voltada para o **atendimento de pedi
 
 - Gerenciamento global do carrinho com **Zustand**
 - Mantém os produtos adicionados com quantidade e observações
-- Preparado para futura integração com uma tela de checkout
+- gerencia passos até finalizar a compra e enviar para o whatsapp do restaurante
 
 ---
 
