@@ -59,6 +59,18 @@ Este projeto é uma aplicação web moderna voltada para o **atendimento de pedi
 
 ---
 
+## 📁 Organização de Pastas
+```
+src/
+├── app/             # Responsável pela navegação e definição das rotas
+├── componentes/     # Agrupa os componentes reutilizáveis da aplicação
+├── store/           # Armazena os estados globais
+├── data/            # Dados mockados para uso em desenvolvimento
+├── lib/             # Configurações e inicializações de bibliotecas externas
+├── shadCn/ui/       # Componentes do shadcn/ui utilizados no projeto
+```
+
+
 ## 📌 Próximos Passos
 
 - [ ] Integração com um backend para armazenar pedidos e produtos
