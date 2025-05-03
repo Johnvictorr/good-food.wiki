@@ -30,7 +30,7 @@ Este projeto é uma aplicação web moderna voltada para o **atendimento de pedi
 - Mostra nome, imagem e preço de cada item
 - Permite adicionar rapidamente um item ao carrinho
 
-### 🧃 Tela de Produto Detalhado (`/product/[id]`)
+### 🧃 Tela de Produto Detalhado (`/foodSelected/[id]`)
 
 - Apresenta informações detalhadas do item selecionado
 - Permite:
